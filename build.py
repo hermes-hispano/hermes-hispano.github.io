@@ -13,9 +13,9 @@ PLANTILLA = (AQUI / "plantilla.html").read_text(encoding="utf-8")
 GH = "https://github.com/hermes-hispano/hermes-hispano/blob/main/guias/"
 # Guías previstas que aún no están publicadas (se ocultan solas cuando existe el archivo).
 PREVISTAS = [
-    ("04", "Hermes en tu Telegram", "Tu agente en el móvil."),
-    ("05", "Tus primeras habilidades", "Instalar, crear y compartir."),
-    ("06", "Tareas programadas", "Que trabaje solo, a la hora que le digas."),
+    ("05", "Hermes en tu Telegram", "Tu agente en el móvil."),
+    ("06", "Tus primeras habilidades", "Instalar, crear y compartir."),
+    ("07", "Tareas programadas", "Que trabaje solo, a la hora que le digas."),
 ]
 
 def cabecera(texto):
