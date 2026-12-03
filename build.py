@@ -469,6 +469,20 @@ portada = f'''
     <a class="chan" href="{GH_REPO}/blob/main/CONTRIBUTING.md"><b>Aporta una guía o habilidad</b><span>Te ayudamos a dejarla fina</span></a>
   </div>
 </div></section>
+
+<section id="otras"><div class="wrap join">
+  <div>
+    <div class="eyebrow">Otras comunidades</div>
+    <h2>No estamos solos</h2>
+    <p class="gris">Hermes tiene comunidad oficial y otras independientes que merecen la pena. Las enlazamos sin acuerdos ni contrapartidas.</p>
+  </div>
+  <div>
+    <a class="chan" href="https://discord.gg/NousResearch"><b>Discord de Nous Research</b><span>La comunidad oficial, en inglés</span></a>
+    <a class="chan" href="https://hermeslatam.com/"><b>Hermes LATAM</b><span>Comunidad latinoamericana de agentes</span></a>
+    <a class="chan" href="https://github.com/Hermes-brasil/hermes-brasil"><b>Hermes Brasil</b><span>La comunidad en portugués</span></a>
+    <a class="chan" href="https://hermesatlas.com/"><b>Hermes Atlas</b><span>Catálogo del ecosistema, en inglés</span></a>
+  </div>
+</div></section>
 '''
 pagina("/", "Hermes Hispano · Hermes Agent en español", portada, "", "inicio", "pag-inicio")
 
