@@ -38,9 +38,8 @@ SECCIONES = [
 ]
 # Guías previstas que aún no están publicadas (desaparecen solas cuando existe el archivo).
 PREVISTAS = [
-    ("05", "Hermes en tu Telegram", "Tu agente en el móvil."),
-    ("06", "Tus primeras habilidades", "Instalar, crear y compartir."),
-    ("07", "Tareas programadas", "Que trabaje solo, a la hora que le digas."),
+    ("06", "Hermes en tu Telegram", "Tu agente en el móvil."),
+    ("07", "Tus primeras habilidades", "Instalar, crear y compartir."),
 ]
 MESES = "ene feb mar abr may jun jul ago sep oct nov dic".split()
 MESES_L = "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split()
